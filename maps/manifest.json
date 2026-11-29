@@ -4,26 +4,26 @@
     "id": "rail-map-painter",
     "document_version": 81
   },
-  "map_revision": "sha256:9abc3ec5bf3895b8e6f77f84071a3cf3f275da81faf22b3f07344a1188286558",
-  "base_map_revision": "sha256:033c65a83e76b2bd599a6a63a853bfb230fe6da73e1aef443e350021d214517f",
-  "base_commit_sha": "ed95183cc9e45d858156226188258c8898511ffd",
-  "operation_id": "32eedca5-754d-4d57-910a-4eca076b4df3",
+  "map_revision": "sha256:604cace0726db777b4399a9c8ab51a14f79b7d45f9aa1a2caef2e991267eb107",
+  "base_map_revision": "sha256:9abc3ec5bf3895b8e6f77f84071a3cf3f275da81faf22b3f07344a1188286558",
+  "base_commit_sha": "52aec8446ff5271ca85139e77639e840f5bc719b",
+  "operation_id": "b047ad09-17ac-4a31-89c4-11d699776038",
   "contributor_display_name": "OrangeTiger",
-  "summary": "视觉优化",
+  "summary": "线路更新",
   "selected_issue_numbers": [],
-  "created_at": "2026-11-12T12:45:51.302Z",
+  "created_at": "2026-11-29T17:44:43.577Z",
   "files": {
     "json": {
       "path": "maps/network.json",
-      "sha256": "b70a7fe1b3f27692ac2b1f27260f00e61cbcbd8df1818a1e9da43297ebaaea34",
-      "bytes": 223444
+      "sha256": "9334244156a000f7bc7b98e9017ca6f2add2f30de15064117416bd1bc116655f",
+      "bytes": 221126
     },
     "png": {
       "path": "maps/network.png",
-      "sha256": "d116c94ce5c98ab9414cdb6df6870a8d55f9dd137a64295f7be18271c0dc41a9",
-      "bytes": 5419889,
-      "width": 16231,
-      "height": 8034
+      "sha256": "37440e3ba11b8762716bafbb00bb6d5bcea675f9ff22470f45e17b8acebdcdc4",
+      "bytes": 2735821,
+      "width": 10821,
+      "height": 5357
     }
   }
 }
