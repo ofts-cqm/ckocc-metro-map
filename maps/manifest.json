@@ -2,28 +2,34 @@
   "schema_version": 1,
   "editor": {
     "id": "rail-map-painter",
-    "document_version": 81
+    "document_version": 85
   },
-  "map_revision": "sha256:604cace0726db777b4399a9c8ab51a14f79b7d45f9aa1a2caef2e991267eb107",
-  "base_map_revision": "sha256:9abc3ec5bf3895b8e6f77f84071a3cf3f275da81faf22b3f07344a1188286558",
-  "base_commit_sha": "52aec8446ff5271ca85139e77639e840f5bc719b",
-  "operation_id": "b047ad09-17ac-4a31-89c4-11d699776038",
+  "map_revision": "sha256:4546945400075c985e02cfafbd326cbaa53096b0dd4f2f5b374ec2fa16319d41",
+  "base_map_revision": "sha256:604cace0726db777b4399a9c8ab51a14f79b7d45f9aa1a2caef2e991267eb107",
+  "base_commit_sha": "e6a8700a3ecb5e029c70e8d85373e96ed881d0aa",
+  "operation_id": "89111cdb-d933-4aab-9e12-9e0b22fae7ba",
   "contributor_display_name": "OrangeTiger",
-  "summary": "线路更新",
-  "selected_issue_numbers": [],
-  "created_at": "2026-11-29T17:44:43.577Z",
+  "summary": "更新了内容",
+  "selected_issue_numbers": [
+    26,
+    25,
+    24,
+    23,
+    22
+  ],
+  "created_at": "2026-12-23T17:46:52.173Z",
   "files": {
     "json": {
       "path": "maps/network.json",
-      "sha256": "9334244156a000f7bc7b98e9017ca6f2add2f30de15064117416bd1bc116655f",
-      "bytes": 221126
+      "sha256": "1e2ce969bf4d5ca5c06b93f8b22dffdab1bc9badd8fb620ecc1b57aaf419bac5",
+      "bytes": 224590
     },
     "png": {
       "path": "maps/network.png",
-      "sha256": "37440e3ba11b8762716bafbb00bb6d5bcea675f9ff22470f45e17b8acebdcdc4",
-      "bytes": 2735821,
-      "width": 10821,
-      "height": 5357
+      "sha256": "f84503beabac04f3416129b3f18d46d825b936380feac27bda63bfdde7d491fb",
+      "bytes": 3017367,
+      "width": 10823,
+      "height": 5358
     }
   }
 }
