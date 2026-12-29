@@ -2,33 +2,27 @@
   "schema_version": 1,
   "editor": {
     "id": "rail-map-painter",
-    "document_version": 85
+    "document_version": 86
   },
-  "map_revision": "sha256:4546945400075c985e02cfafbd326cbaa53096b0dd4f2f5b374ec2fa16319d41",
-  "base_map_revision": "sha256:604cace0726db777b4399a9c8ab51a14f79b7d45f9aa1a2caef2e991267eb107",
-  "base_commit_sha": "e6a8700a3ecb5e029c70e8d85373e96ed881d0aa",
-  "operation_id": "89111cdb-d933-4aab-9e12-9e0b22fae7ba",
+  "map_revision": "sha256:d2dc3d081ece2a45a45f32388fd78105d00d43c1736cdc077d1cdb31a5e7621b",
+  "base_map_revision": "sha256:4546945400075c985e02cfafbd326cbaa53096b0dd4f2f5b374ec2fa16319d41",
+  "base_commit_sha": "71acad9f2151c0249c57d9be15f3c928d8a0f1fb",
+  "operation_id": "a44042f0-baaa-4898-a365-20a55adbc8ab",
   "contributor_display_name": "OrangeTiger",
-  "summary": "更新了内容",
-  "selected_issue_numbers": [
-    26,
-    25,
-    24,
-    23,
-    22
-  ],
-  "created_at": "2026-12-23T17:46:52.173Z",
+  "summary": "修复一些bug",
+  "selected_issue_numbers": [],
+  "created_at": "2026-12-29T14:56:33.216Z",
   "files": {
     "json": {
       "path": "maps/network.json",
-      "sha256": "1e2ce969bf4d5ca5c06b93f8b22dffdab1bc9badd8fb620ecc1b57aaf419bac5",
-      "bytes": 224590
+      "sha256": "df17f7d3dd697e100723bf099e60b9c4f3aebdf784ce1807fa948c7d4b267e2c",
+      "bytes": 229814
     },
     "png": {
       "path": "maps/network.png",
-      "sha256": "f84503beabac04f3416129b3f18d46d825b936380feac27bda63bfdde7d491fb",
-      "bytes": 3017367,
-      "width": 10823,
+      "sha256": "092b2c654cd9496f7980cc9d737f3d9be2cb9f35f0936d54fb2109159bb63c8f",
+      "bytes": 3020997,
+      "width": 10821,
       "height": 5358
     }
   }
